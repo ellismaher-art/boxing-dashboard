@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment files
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Build output
+frontend/dist/
+
+# Data
+data/
+backend/data/
+
+# macOS
+.DS_Store
