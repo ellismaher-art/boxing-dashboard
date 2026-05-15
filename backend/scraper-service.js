@@ -72,7 +72,7 @@ async function scrape() {
   const postsRun = await client.actor("apify/instagram-scraper").call({
     directUrls: [`https://www.instagram.com/${username}/`],
     resultsType: "posts",
-    resultsLimit: 50,
+    resultsLimit: 12,
   });
   const postsItems = await client.dataset(postsRun.defaultDatasetId).listItems();
   const posts = postsItems.items;

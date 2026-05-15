@@ -27,7 +27,7 @@ const DEMO = { metrics:{followers:12847,followersWoW:3.4,engRate:4.7,engWoW:0.3,
 
 // ── helpers ────────────────────────────────────────────────────
 const pct  = v => (v>0?"+":"")+v+"%";
-const fmt  = n => n>=1000?(n/1000).toFixed(1)+"k":String(n??0);
+const fmt  = n => n>=1_000_000?(n/1_000_000).toFixed(1)+"M":n>=1000?(n/1000).toFixed(1)+"K":String(n??0);
 const ago  = iso => { const m=Math.round((Date.now()-new Date(iso))/60000); return m<60?`${m}m ago`:`${Math.round(m/60)}h ago`; };
 const heat = v => v<20?"#1a1a1a":v<40?"#2d1a0a":v<60?"#6b3a10":v<80?"#b06020":C.gold;
 
